@@ -1,0 +1,9 @@
+
+.ifo-webinars-extra{position:relative;max-width:1100px;margin:2rem auto;padding:clamp(1rem,4vw,2rem);background:#fff;color:#231934;border:1px solid #dcd4e7;border-radius:20px;box-sizing:border-box;text-align:left}
+.ifo-webinars-extra h2{color:#302048;margin:0 0 .65rem;font-size:clamp(1.32rem,3.5vw,1.9rem);line-height:1.2}
+.ifo-webinars-extra p{color:#4d425c;margin:.55rem 0 .9rem;max-width:75ch;line-height:1.5}
+.ifo-webinars-extra a,.ifo-webinar-links a{color:#58388e;font-weight:700;text-decoration:underline;text-underline-offset:.2em;word-break:normal;overflow-wrap:anywhere}
+.ifo-webinars-extra a:focus-visible,.ifo-webinar-links a:focus-visible{outline:3px solid #9b6109;outline-offset:2px;border-radius:2px}
+.ifo-webinar-links{margin:.8rem 0;padding:0;list-style:none;display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.ifo-webinar-links li{display:block;margin:0;padding:.7rem .85rem;border:1px solid #e8dff0;border-radius:10px;background:#fbf8ff;line-height:1.35}
+.ifo-webinar-links small{color:#534960;font-size:.875rem;display:block;margin-top:.32rem}
