@@ -1,0 +1,150 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Погляд 5 експертів</title>
+<style>
+:root{--ink:#111318;--mut:#505b68;--line:#e1e6ed;--cyan:#b3f0fb;--pane:#f4f6fa;--bg:white;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:white;line-height:1.5}
+*{box-sizing:border-box;min-width:0}body{margin:0}header{background:var(--cyan);padding:24px 0}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.wrap{max-width:1240px;margin:auto;padding:0 20px}h1,h2,h3,p{margin:0 0 .6rem}h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;letter-spacing:-.04em}h2{font-size:1.35rem;line-height:1.2}h3{font-size:1.05rem}main{padding:24px 0 45px}.tag{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#324b58}.status{font-weight:700}.muted{color:var(--mut);font-size:.94rem}.round N{font-size:1.8rem}.round{display:flex;align-items:center;gap:.7rem;background:white;border-radius:16px;padding:10px 18px;font-weight:700}.round b{font-size:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.role-card{padding:16px;border-radius:22px;background:var(--c);display:flex;flex-direction:column;gap:8px;border:3px solid transparent;color:#111318}.role-card.active{border-color:#111318;box-shadow:0 4px 12px #19202b24}.digit{font-size:clamp(1.9rem,3vw,2.7rem);font-weight:850;line-height:1}.role{font-weight:850;line-height:1.2;font-size:1.1rem}.role-card ul{padding-left:18px;margin:.25rem 0 0;font-size:.9rem}.box{border-radius:22px;background:var(--pane);padding:clamp(14px,3vw,24px);margin:18px 0;border:1px solid var(--line)}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.time{font-size:clamp(2.6rem,7vw,4.5rem);font-weight:850;line-height:1;font-variant-numeric:tabular-nums}.pill{border:1px solid #d6dbe2;background:white;border-radius:999px;display:inline-block;padding:.25rem .8rem;font-weight:750}.primary{background:#111318;color:white;border-color:#111318}.secondary{background:white}.danger{color:#933318}.small{font-size:.87rem}.private{border-left:5px solid #6678c6;background:#edf1ff}.no-share{background:#fff4dc;border:1px solid #e2c795}
+button,input,select,textarea{font:inherit;color:inherit;max-width:100%}button{min-height:44px;border-radius:12px;border:1.5px solid #333b46;padding:.5rem .9rem;background:white;cursor:pointer;font-weight:750}button:hover{filter:brightness(.96)}button:disabled{cursor:default;opacity:.52}a{color:#174479}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6a5cff;outline-offset:2px}input,select,textarea{display:block;width:100%;min-height:44px;border:1px solid #aeb9c7;background:white;border-radius:10px;padding:.6rem .7rem}textarea{resize:vertical;min-height:100px}label{display:block;font-weight:700;margin-bottom:12px}label input,label textarea,label select{margin-top:.3rem;font-weight:400}input.link{font-family:ui-monospace,monospace;font-size:.85rem;white-space:nowrap;overflow:hidden}.controls{display:flex;gap:10px;flex-wrap:wrap}.controls>*{flex:1 1 150px}.controls select{width:auto}.feedback article{background:white;border:1px solid var(--line);padding:14px;border-radius:13px;margin:8px 0}.feedback p,.feedback li{white-space:pre-wrap;overflow-wrap:anywhere}.feedback li{margin:.4rem 0}.report-section{margin:1.6rem 0}.report-section>h2{font-size:1.5rem;padding:.6rem;border-radius:12px;background:#edf4fa}.report-section>.group{break-inside:auto}.report-section ol{padding-left:24px}#presenter .private{border-left:0;border-top:5px solid #3f6c92;background:linear-gradient(180deg,#b3f0fb80,#fff);padding:clamp(16px,4vw,28px)}#presenter #pTitle{font-size:clamp(1.6rem,4vw,2.5rem);letter-spacing:-.03em}#presenter .feedback .group{border:1px solid #00000012}#presenter .feedback ul{padding-left:19px}#presenter .feedback article{margin:0}.simple-head{max-width:680px;margin-inline:auto}.simple-head label{margin:1rem 0}.simple-head button{width:100%}.feedback .group{background:var(--c);padding:12px;border-radius:15px;margin:12px 0}.field-error{color:#9a2d15;font-weight:750}#toast{min-height:1.6em;white-space:pre-wrap}.hidden,[hidden]{display:none!important}.links{display:grid;gap:10px}.past{border-bottom:1px solid var(--line);padding:12px 0}.past h3{margin:0}.safe{background:#fff;border:1px solid var(--line);padding:.7rem;border-radius:12px}.water{padding:14px;background:white;border-radius:12px;font-weight:750;font-size:1.1rem}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}}@media(max-width:660px){.wrap{padding:0 13px}.cols{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.role-card{padding:10px;gap:5px}.role-card ul{font-size:.84rem}.role-card .role{font-size:.95rem}header{padding:18px 0}.box{margin:12px 0}.row button{flex-grow:1}}
+@media print{@page{size:A4;margin:14mm}header{display:none}.report-section h2,.report-section h3{break-after:avoid}#presenter .private{background:white!important;border:0!important;padding:0}#presenter .feedback .group{border-left:5px solid var(--c)!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}.no-print,.grid,#toast,#gate,.links,button{display:none!important}.box,.feedback .group{background:white!important;border:1px solid #888;break-inside:auto}.feedback article{break-inside:avoid}}
+</style></head><body><header><div class="wrap"><div><p class="tag">Експертиза навчальних програм</p><h1>Погляд 5 експертів</h1><p id="subtitle">П’ять ролей · плюси та запитання</p></div><div class="round"><span>Презентація</span><b id="roundNo">—</b></div></div></header>
+<main class="wrap"><p id="toast" role="status" aria-live="polite"></p>
+<section id="gate" class="box"><h2>Відкрийте посилання від модератора</h2><p>Щоб додати плюси й запитання, відкрийте посилання на конкретну програму. Зведений документ відкривається за окремим посиланням після завершення збору.</p></section>
+<section id="maker" class="box simple-head" hidden><h2>Створіть форму для своєї програми</h2><p>Напишіть назву. Після цього отримаєте посилання для експертів і зведений документ.</p><label>Назва програми *<input id="makerTopic" maxlength="200" placeholder="Назва модельної навчальної програми"></label><label>Ім’я автора (необов’язково)<input id="makerAuthor" maxlength="120" placeholder="Ім’я або псевдонім"></label><button id="makeForm" class="primary">Створити форму</button></section>
+<section id="ownerForm" class="box simple-head" hidden><p class="tag">Форма створена</p><h2 id="ownerTitle"></h2><p id="ownerCount" class="pill"></p><label>Посилання для експертів<input class="link" id="ownerExpert" readonly></label><button class="primary" data-copy="ownerExpert">Копіювати форму в чат</button><label style="margin-top:1rem">Посилання на зведений документ<input class="link" id="ownerReport" readonly></label><button data-copy="ownerReport">Копіювати документ у чат</button><p class="muted">Документ відкриється після завершення збору. Тоді кожен за посиланням зможе зберегти PDF.</p><div class="box"><h3>Час на заповнення</h3><div class="time" id="ownerClock">—</div><label>Тривалість<select id="ownerDuration"><option value="60">1 хв</option><option value="90">1,5 хв</option><option value="120" selected>2 хв</option><option value="180">3 хв</option><option value="300">5 хв</option></select></label><button id="ownerStart" class="primary">Почати збір</button><button id="ownerClose">Завершити збір</button></div><p class="muted">Не пересилайте адресу цієї сторінки керування. Копіюйте лише два посилання вище.</p></section>
+<section id="adm" hidden>
+<div class="box no-print simple-head"><h2>Сформувати сторінку експертизи</h2><p class="muted">Вкажіть назву програми. Ім’я автора необов’язкове. Згенеруйте два посилання: на відгуки та на підсумковий документ.</p>
+<label>Назва програми *<input id="topic" maxlength="200" placeholder="Введіть назву"></label>
+<label>Ім’я доповідача (необов’язково)<input id="speaker" maxlength="120" autocomplete="off" placeholder="Ім’я або псевдонім"></label>
+<button id="next" class="primary">Створити сторінку</button><p class="muted" id="nextHint">Ролі зсуваються автоматично для кожної наступної презентації.</p></div>
+<div id="roomControls" hidden><div class="box no-print" id="curPanel" hidden><h2 id="curTitle"></h2><div class="row"><div class="time" id="modClock" aria-live="off">—</div><p id="modCount" class="pill">0 відгуків</p></div>
+<div id="presenterBox" class="box private" hidden><h3>Підсумковий документ</h3><p class="muted">Надішліть це посилання у чат. Після завершення збору будь-хто з цим посиланням зможе переглянути документ і зберегти PDF.</p><input id="presenterLink" class="link" readonly aria-label="Посилання на документ"><button data-copy="presenterLink" class="primary">Копіювати документ</button></div>
+<div class="links"><label>Форма для всіх експертів<input class="link" id="inviteLink" readonly></label><button data-copy="inviteLink">Копіювати форму</button></div>
+<div class="row" style="margin-top:12px"><label style="margin:0">Час<select id="duration"><option value="60">1 хв</option><option value="90">1,5 хв</option><option value="120" selected>2 хв</option><option value="180">3 хв</option><option value="300">5 хв</option></select></label><button id="start" class="primary" disabled>Почати збір</button><button id="close" disabled>Завершити збір</button></div>
+<details class="safe" style="margin-top:12px"><summary>Дошка для демонстрації в Zoom</summary><p>На дошці немає приватних коментарів.</p><input class="link" id="screenLink" readonly aria-label="Дошка Zoom"><button data-copy="screenLink">Копіювати дошку</button></details></div>
+<details class="box no-print"><summary>Попередні документи</summary><p class="muted">Можна повторно скопіювати посилання на будь-який документ.</p><div id="archive"></div></details>
+<div class="box private" id="modReport" hidden><h2 id="modReportTitle"></h2><div class="row no-print"><button id="csv">CSV для Google Таблиць</button><button id="printMod">Зберегти PDF</button><button id="hideReport">Закрити звіт</button></div><div id="modComments" class="feedback"></div></div></div>
+<details class="box no-print"><summary>Інша зустріч (необов’язково)</summary><label>Оберіть зустріч<select id="rooms"><option value="">Оберіть зустріч</option></select></label><div class="controls"><input id="roomName" placeholder="Назва нової зустрічі" aria-label="Назва нової зустрічі" maxlength="120"><button id="newRoom">Створити нову зустріч</button></div></details></section>
+<section id="public" hidden><div class="row"><h2 id="publicTopic">Очікуємо презентацію</h2><span id="publicCount" class="pill">0 відгуків</span></div><p id="roomLabel" class="muted"></p><div class="grid" id="roles"></div><p class="muted" style="margin-top:12px">Після кожної презентації роль зсувається на одну. Для першої презентації використайте останню цифру телефона. Для наступних звіртеся з актуальними кольоровими картками та оберіть цифру поточної ролі.</p><div class="cols"><div class="box"><h2>Час на відгук</h2><div class="time" id="clock">—</div><p id="message" class="status"></p></div><div id="instructions" class="box"><h2>Як працюємо</h2><div class="water">➕ Плюси &nbsp; / &nbsp; ❓ Запитання</div><p class="muted">Збираємо лише сильні сторони та запитання, без негативних відгуків. Коментарі не публікуються на спільній дошці. Після завершення збираємо їх в один документ, доступний усім, хто отримає посилання на нього.</p></div></div>
+<section id="expertForm" class="box" hidden><h2>Ваш погляд</h2><label>Цифра Вашої поточної експертної ролі *<select id="digit"><option value="">Оберіть цифру 0–9</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></label><p id="myRole" class="pill">Оберіть цифру</p><label>➕ Плюси<textarea id="strong" maxlength="1200" placeholder="Що вдалося? Що сподобалося?"></textarea></label><label>❓ Запитання<textarea id="question" maxlength="1200" placeholder="Що хочете запитати?"></textarea></label><button id="send" class="primary" disabled>Надіслати відгук</button><p id="sent" class="status" aria-live="polite"></p></section></section>
+<section id="presenter" hidden><div class="box private"><p class="tag">Погляд 5 експертів · Підсумковий документ</p><h2 id="pTitle">Зведені відгуки</h2><p id="pInfo" class="muted"></p><div id="pCount" class="pill"></div><p class="no-print">Зібрані плюси та запитання за п’ятьма експертними ролями. Для PDF натисніть кнопку і в діалозі друку оберіть «Зберегти як PDF».</p><div class="row no-print"><button id="pPrint" hidden>Зберегти PDF</button><button id="pCsv" hidden>CSV для Google Таблиць</button></div></div><div id="pComments" class="feedback"></div></section>
+</main><script>
+'use strict';
+const API='https://ifo-five-experts.lus0561.chatgpt.site';
+const $=id=>document.getElementById(id), html=(v)=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])), text=(id,v)=>$(id).textContent=v??'', show=(id,v=true)=>$(id).hidden=!v;
+const R=[
+ {e:'🔬',n:'Науковий',c:'#c9c3ff',d:['коректність і сучасність змісту','відповідність результатів змісту']},
+ {e:'💻',n:'Технологічний',c:'#b3f0fb',d:['реалістичність ПЗ, обладнання, платформ','альтернативи']},
+ {e:'📚',n:'Педагогічний',c:'#f6c3e3',d:['логіка курсу','вікова відповідність','узгодженість результатів і оцінювання']},
+ {e:'🤝',n:'Колега з іншої школи',c:'#d7f5a8',d:['готовність узяти програму у свою школу','зрозумілість опису','що потрібно, щоб почати']},
+ {e:'🎒',n:'Від імені учня',c:'#ffe7a3',d:['привабливість, зрозумілість мети','практична цінність','вибір']}
+];
+const params=new URLSearchParams(location.hash.slice(1)),mode=['create','control','admin','expert','screen','report','presenter'].find(k=>params.has(k)), token=mode?params.get(mode):'';
+let room='',state=null,roundId='',offset=0,report=null,presReport=null,timerBusy=false,ready=false;
+const topicTitle=r=>r?.topic+(r?.speaker?' · '+r.speaker:'');
+const url=(key,value)=>location.origin+location.pathname+'#'+key+'='+encodeURIComponent(value);
+function notice(v,err=false){$('toast').className=err?'field-error':'';text('toast',v);}
+async function api(path,body){
+ const o={method:body===undefined?'GET':'POST',headers:{Authorization:'Bearer '+token},credentials:API?'omit':'same-origin',cache:'no-store',referrerPolicy:'no-referrer'};
+ if(body!==undefined){o.headers['Content-Type']='application/json';o.body=JSON.stringify(body);}
+ const rr=await fetch(API+'/api/'+path,o);
+ const v=await rr.json();if(!rr.ok)throw Error(v.error||'Помилка з’єднання.');return v;
+}
+const act=async(fn)=>{try{notice('');await fn();}catch(e){notice(e.message,true)}};
+function cards(n=1,d=''){
+ const g=d===''?-1:Math.floor(Number(d)/2);
+ $('roles').innerHTML=R.map((_,i)=>{let r=R[(i+n-1)%5];return '<article class="role-card'+(i===g?' active':'')+'" style="--c:'+r.c+'"><div>цифра <span class="digit">'+(i*2)+'–'+(i*2+1)+'</span></div><div class="role">'+r.e+' '+r.n+'</div><ul>'+r.d.map(x=>'<li>'+x+'</li>').join('')+'</ul></article>';}).join('');
+}
+function fmt(seconds){return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');}
+function remaining(r){return Math.max(0,Math.ceil((r.ends-(Date.now()+offset))/1000));}
+function tick(){
+ const r=state?.round||state?.current;if(!r)return;
+ const v=r.state==='waiting'?'Очікуємо':r.state==='closed'?'Завершено':fmt(remaining(r)); if(mode==='admin')text('modClock',v);if(mode==='control')text('ownerClock',v);if(mode==='expert'||mode==='screen')text('clock',v);
+ if(mode==='expert'&&r.state==='open'&&remaining(r)===0)$('send').disabled=true;
+}
+function renderGroups(id,comments){
+ function section(key,title,symbol){
+ const total=comments.filter(x=>x[key]).length;
+ return '<section class="report-section"><h2>'+symbol+' '+title+' · '+total+'</h2>'+R.map((r,i)=>{const c=comments.filter(x=>x.role===i&&x[key]);return '<section class="group" style="--c:'+r.c+'"><h3>'+r.e+' '+r.n+' · '+c.length+'</h3>'+(c.length?'<article><ol>'+c.map(x=>'<li>'+html(x[key])+'</li>').join('')+'</ol></article>':'<p class="muted">Немає.</p>')+'</section>';}).join('')+'</section>';
+ }
+ $(id).innerHTML=section('strong','Плюси','➕')+section('question','Запитання','❓');
+}
+function download(rep){
+ const guard=v=>{let s=String(v??'');if(/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
+ const out=[['№ презентації','Доповідач','Програма','Роль','Остання цифра','Плюси','Запитання'],...rep.comments.map(c=>[rep.round.n,rep.round.speaker,rep.round.topic,R[c.role].n,c.digit??"",c.strong,c.question])].map(r=>r.map(guard).join(',')).join('\r\n');
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff'+out],{type:'text/csv;charset=utf-8'}));link.download='відгуки-'+rep.round.n+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+}
+async function getRooms(){
+ const v=await api('admin/rooms');$('rooms').replaceChildren(new Option('Оберіть зустріч',''),...v.rooms.map(x=>new Option(x.name,x.id)));
+ if(!room&&v.rooms.length)room=v.rooms[0].id;
+ if(room&&v.rooms.some(x=>x.id===room))$('rooms').value=room;
+}
+let archiveSignature='',creating=false;
+async function getAdmin(){
+ if(!room)return;const id=room,v=await api('admin/state?room='+id);if(room!==id)return;state=v;offset=v.now-Date.now();const r=v.current;show('roomControls');show('curPanel',!!r);
+ text('subtitle','Плюси та запитання · один документ');text('roundNo',r?.n??'—');text('curTitle',r?topicTitle(r):'Підготуйте першу презентацію');text('modCount',v.count+' відгуків');
+ $('inviteLink').value=url('expert',r?.feedback||v.room.invite);$('screenLink').value=url('screen',r?.feedback||v.room.invite);
+ $('start').disabled=!r||r.state!=='waiting';$('close').disabled=!r||r.state==='closed';$('next').disabled=creating||!!r&&r.state!=='closed';text('nextHint',$('next').disabled?'Завершіть поточний збір, щоб сформувати наступну сторінку.':'Ролі зсуваються автоматично для наступної презентації.');
+ show('presenterBox',!!r);if(r)$('presenterLink').value=url('report',r.presenter);
+ const key=JSON.stringify(v.rounds.map(x=>[x.id,x.ends,x.ends<=v.now&&x.ends!==0]));
+ if(key!==archiveSignature){archiveSignature=key;
+ $('archive').innerHTML=v.rounds.map(x=>'<div class="past"><h3>№'+x.n+' · '+html(x.topic)+'</h3><p>'+html(x.speaker)+'</p><div class="row"><button data-present="'+html(x.presenter)+'">Копіювати документ</button>'+(x.ends>0&&x.ends<=v.now?'<button data-report="'+html(x.id)+'">Приватний звіт</button>':'')+'</div></div>').join('')||'<p class="muted">Ще немає презентацій.</p>';}
+ tick();
+}
+async function copy(value){
+ try{await navigator.clipboard.writeText(value);notice('Посилання скопійовано.');}catch{notice('Скопіюйте посилання вручну з поля.',true);}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.copy)copy($(b.dataset.copy).value);if(b.dataset.present){copy(url('report',b.dataset.present));}
+ if(b.dataset.report)act(async()=>{report=await api('admin/report?room='+room+'&round='+b.dataset.report);text('modReportTitle','Презентація №'+report.round.n+' · '+topicTitle(report.round));renderGroups('modComments',report.comments);show('modReport');$('modReport').scrollIntoView({block:'start'});});
+});
+$('newRoom').onclick=()=>act(async()=>{const name=$('roomName').value.trim();if(!name)throw Error('Вкажіть назву зустрічі.');const r=await api('admin/rooms',{name});room=r.id;archiveSignature='';$('roomName').value='';await getRooms();await getAdmin();});
+$('rooms').onchange=()=>act(async()=>{room=$('rooms').value;archiveSignature='';show('modReport',false);show('roomControls',!!room);if(room)await getAdmin()});
+$('next').onclick=()=>act(async()=>{if(creating)return;if(!$('topic').value.trim())throw Error('Вкажіть назву програми.');creating=true;$('next').disabled=true;try{if(!room){const v=await api('admin/rooms',{name:'Експертиза програм · '+new Date().toLocaleDateString('uk-UA')});room=v.id;await getRooms();}await api('admin/new',{room,speaker:$('speaker').value,topic:$('topic').value});$('speaker').value='';$('topic').value='';await getAdmin();}finally{creating=false;$('next').disabled=!!state?.current&&state.current.state!=='closed';}});
+$('start').onclick=()=>act(async()=>{await api('admin/start',{room,round:state.current?.id,seconds:Number($('duration').value)});await getAdmin()});
+$('close').onclick=()=>act(async()=>{await api('admin/close',{room,round:state.current?.id});await getAdmin()});
+$('csv').onclick=()=>report&&download(report);$('pCsv').onclick=()=>presReport&&download(presReport);$('printMod').onclick=$('pPrint').onclick=()=>window.print();$('hideReport').onclick=()=>show('modReport',false);
+let voter='',digit='',isSending=false;
+function roleNow(){return digit===''?-1:(Math.floor(Number(digit)/2)+(state?.round?.n||1)-1)%5}
+function roleUI(){const role=roleNow();cards(state?.round?.n||1,digit);text('myRole',role<0?'Оберіть цифру':R[role].e+' '+R[role].n);$('send').disabled=!voter||role<0||state?.round?.state!=='open'||remaining(state.round)===0||isSending;}
+async function getPublic(){
+ const v=await api('state');const prev=state?.round?.state, id=state?.round?.id;state=v;offset=v.now-Date.now();const r=v.round; text('subtitle','Оберіть цифру поточної експертної ролі');text('roundNo',r?.n||'—');text('roomLabel',v.room.name);text('publicTopic',r?topicTitle(r):'Очікуємо першу презентацію');text('publicCount',v.count+' відгуків');
+ if(r?.id!==id||!ready){text('sent','');$('strong').value='';$('question').value='';digit='';$('digit').value='';ready=true;cards(r?.n||1,digit);}
+ text('message',!r||r.state==='waiting'?'Готуємося до відгуків':r.state==='open'?'Час для відгуків іде':'Збір завершено. Підсумковий документ готовий.');
+ if(mode==='expert'){show('expertForm',!!r);for(const k of ['strong','question','digit'])$(k).disabled=r?.state==='closed';roleUI();}
+ tick();
+}
+$('digit').onchange=()=>{digit=$('digit').value;roleUI()};
+$('send').onclick=()=>act(async()=>{
+ if(isSending)return;const r=state?.round;const g=Math.floor(Number(digit)/2);isSending=true;roleUI();
+ try{await api('submit',{round:r.id,voter,digit:Number(digit),group:g,strong:$('strong').value,question:$('question').value});text('sent','✓ Відгук збережено. До завершення можна виправити й надіслати ще раз.');}
+ finally{isSending=false;roleUI();}await getPublic();
+});
+let pSig='';
+async function getPresenter(){
+ const v=await api('presenter');const r=v.round;text('roundNo',r.n);text('subtitle','Зведені відгуки експертів');text('pTitle',topicTitle(r));text('pCount',v.count+' відгуків');const closed=r.state==='closed';
+ text('pInfo',closed?'Експертизу завершено. Відгуки згруповані за п’ятьма ролями.':'Відгуки стануть доступні після завершення збору.');show('pPrint',closed);show('pCsv',closed);
+ if(closed){presReport=v;const sig=JSON.stringify(v.comments);if(sig!==pSig){pSig=sig;renderGroups('pComments',v.comments);}}else $('pComments').replaceChildren();
+}
+let making=false;
+$('makeForm').onclick=()=>act(async()=>{if(making)return;const topic=$('makerTopic').value.trim();if(!topic)throw Error('Вкажіть назву програми.');making=true;$('makeForm').disabled=true;try{const v=await api('create',{topic,speaker:$('makerAuthor').value});location.hash='control='+v.control;location.reload();}finally{making=false;$('makeForm').disabled=false;}});
+async function getControl(){
+ const v=await api('control');state=v;offset=v.now-Date.now();const r=v.round;
+ text('roundNo',r.n);text('ownerTitle',topicTitle(r));text('ownerCount',v.count+' відгуків');
+ $('ownerExpert').value=url('expert',v.feedback);$('ownerReport').value=url('report',v.report);
+ $('ownerStart').disabled=r.state!=='waiting';$('ownerClose').disabled=r.state==='closed';$('ownerDuration').disabled=r.state!=='waiting';tick();
+}
+$('ownerStart').onclick=()=>act(async()=>{await api('control',{action:'start',seconds:Number($('ownerDuration').value)});await getControl()});
+$('ownerClose').onclick=()=>act(async()=>{await api('control',{action:'close'});await getControl()});
+async function poll(){
+ if(timerBusy)return;timerBusy=true;try{if(mode==='admin')await getAdmin();else if(mode==='control')await getControl();else if(mode==='create')return;else if((mode==='report'||mode==='presenter'))await getPresenter();else if(mode==='expert'||mode==='screen')await getPublic();}catch(e){notice(e.message,true);}finally{timerBusy=false;}
+}
+async function init(){
+ if(!mode||!token)return;show('gate',false);
+ if(mode==='create')show('maker');
+ if(mode==='control')show('ownerForm');
+ if(mode==='admin'){show('adm');await getRooms();if(room)await getAdmin();}
+ if(mode==='expert'){try{voter=localStorage.getItem('expert-voter')||crypto.randomUUID();localStorage.setItem('expert-voter',voter);}catch{voter=crypto.randomUUID();}if(!/^[0-9]$/.test(digit))digit='';$('digit').value=digit;}
+ if(mode==='expert'||mode==='screen')show('public');
+ if((mode==='report'||mode==='presenter'))show('presenter');
+ await poll();setInterval(poll,2200);setInterval(tick,250);
+}init().catch(e=>notice(e.message,true));
+</script></body></html>
